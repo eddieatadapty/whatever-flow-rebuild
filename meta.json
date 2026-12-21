@@ -1,0 +1,78 @@
+{
+ "scope": "flow",
+ "app": "RakugakiAR",
+ "today": {
+  "text": "every install pays ¥150 on the store page, then moves the phone slowly left and right to find a flat place before the first scan",
+  "source": "audit_frames"
+ },
+ "prices": {
+  "one_time": "¥150",
+  "us": "$0.99",
+  "trial": "none",
+  "source": "App Store listing (Japan and US); paid app, no In-App Purchases listed"
+ },
+ "asks": [],
+ "paywall": {
+  "headline": "Keep every drawing coming to life",
+  "uses_answers": true
+ },
+ "rebuild": "the download is free, the first doodle comes to life before any price, and the same ¥150 unlocks every drawing after it",
+ "flows": [
+  {
+   "channel": "App Store page · parents",
+   "headline": "Who is drawing today?",
+   "paywall_opens_on": "their own doodle, standing up",
+   "note": "tips sized to the child’s age"
+  },
+  {
+   "channel": "App Store page · artists",
+   "headline": "What will you bring to life?",
+   "paywall_opens_on": "★4.5 and four awards",
+   "note": "the record button as soon as it stands"
+  },
+  {
+   "channel": "App Store page · schools",
+   "headline": "How will the class use it?",
+   "paywall_opens_on": "Free and ¥150 in one table",
+   "note": "three doodles playing, then the next child"
+  }
+ ],
+ "ideas": [
+  {
+   "n": 1,
+   "title": "First doodle free, then ¥150 once",
+   "screen": "Unlock",
+   "outcome": "+10–20% store visitors who pay"
+  },
+  {
+   "n": 2,
+   "title": "Show how before the camera opens",
+   "screen": "Show how",
+   "outcome": "+5–15% first doodles alive"
+  },
+  {
+   "n": 3,
+   "title": "One question, three versions",
+   "screen": "One question",
+   "outcome": "+5–10% unlocks"
+  },
+  {
+   "n": 4,
+   "title": "Your awards where they decide",
+   "screen": "Unlock",
+   "outcome": "+5–10% unlocks"
+  },
+  {
+   "n": 5,
+   "title": "If they close, the doodle stays",
+   "screen": "If they close",
+   "outcome": "+3–8% unlocks"
+  }
+ ],
+ "outcome": {
+  "store_visitors_who_pay": "+10–20%",
+  "first_doodles_alive": "+5–15%",
+  "note": "They overlap, so they don’t add up."
+ },
+ "url": "https://eddieatadapty.github.io/whatever-flow-rebuild/"
+}
