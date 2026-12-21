@@ -356,7 +356,7 @@ body.sq .gs-from{left:0;right:0;text-align:center;bottom:16px}
     <span class="brand" data-k="brand"></span>
     <span class="sp"></span>
     <span class="lang"><a href="?lang=en" data-l="en">EN</a><a href="?lang=ja" data-l="ja">日本語</a></span>
-    <a class="skip" href="./" data-k="skip"></a>
+    <a class="skip" href="https://eddieatadapty.github.io/whatever-flow-rebuild/" data-k="skip"></a>
   </div>
 </main>
 <canvas id="confetti" aria-hidden="true"></canvas>
@@ -505,8 +505,8 @@ body.sq .gs-from{left:0;right:0;text-align:center;bottom:16px}
       <div class="yoi mt1 rv" style="--d:180">良いお年を。</div>
       <div class="p mt2 rv" style="--d:250;font-size:4cqw" data-k="c11p"></div>
       <div class="btns rv" style="--d:400">
-        <a class="btn" href="./?view=proto"><span data-k="b1"></span><span>→</span></a>
-        <a class="btn ghost" href="./"><span data-k="b2"></span><span>→</span></a>
+        <a class="btn" href="https://eddieatadapty.github.io/whatever-flow-rebuild/?view=proto"><span data-k="b1"></span><span>→</span></a>
+        <a class="btn ghost" href="https://eddieatadapty.github.io/whatever-flow-rebuild/"><span data-k="b2"></span><span>→</span></a>
         <a class="btn ghost" href="https://adapty.io/schedule-demo/" target="_blank" rel="noopener"><span data-k="b3"></span><span>↗</span></a>
       </div>
       <button class="replay rv" style="--d:500" id="replay" data-k="replay"></button>
@@ -651,7 +651,7 @@ function applyText(){
   $$('[data-count]').forEach(el => el.textContent = fmt(+el.dataset.count, +(el.dataset.dec||0)));
   $$('.lang a').forEach(a => a.classList.toggle('on', a.dataset.l === L));
   if (L === 'ja') { $$('img[data-ja]').forEach(i => i.src = i.dataset.ja);
-    $$('a[href^="./"]').forEach(a => { const h = a.getAttribute('href'); a.setAttribute('href', h + (h.includes('?') ? '&' : '?') + 'lang=ja'); }); }
+    $$('a[href^="https://eddieatadapty.github.io/whatever-flow-rebuild/"]').forEach(a => { const h = a.getAttribute('href'); a.setAttribute('href', h + (h.includes('?') ? '&' : '?') + 'lang=ja'); }); }
 }
 const fmt = (v, dec) => dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US');
 
